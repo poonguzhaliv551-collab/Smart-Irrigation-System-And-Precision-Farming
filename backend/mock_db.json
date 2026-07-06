@@ -1,0 +1,235 @@
+{
+  "users": [],
+  "fields": [
+    {
+      "id": "field-1",
+      "name": "North Wheat Field",
+      "crop": "Wheat",
+      "area": "10 acres",
+      "location": "Zone A"
+    },
+    {
+      "id": "field-2",
+      "name": "South Corn Field",
+      "crop": "Corn",
+      "area": "15 acres",
+      "location": "Zone B"
+    }
+  ],
+  "sensors": [
+    {
+      "id": "sensor-init-24",
+      "moisture": 54,
+      "temperature": 26,
+      "humidity": 50,
+      "waterLevel": 76,
+      "timestamp": "2026-06-22T03:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-23",
+      "moisture": 54,
+      "temperature": 26,
+      "humidity": 50,
+      "waterLevel": 77,
+      "timestamp": "2026-06-22T04:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-22",
+      "moisture": 53,
+      "temperature": 25,
+      "humidity": 50,
+      "waterLevel": 78,
+      "timestamp": "2026-06-22T05:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-21",
+      "moisture": 49,
+      "temperature": 24,
+      "humidity": 51,
+      "waterLevel": 79,
+      "timestamp": "2026-06-22T06:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-20",
+      "moisture": 45,
+      "temperature": 23,
+      "humidity": 52,
+      "waterLevel": 80,
+      "timestamp": "2026-06-22T07:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-19",
+      "moisture": 40,
+      "temperature": 22,
+      "humidity": 53,
+      "waterLevel": 76,
+      "timestamp": "2026-06-22T08:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-18",
+      "moisture": 35,
+      "temperature": 20,
+      "humidity": 55,
+      "waterLevel": 77,
+      "timestamp": "2026-06-22T09:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-17",
+      "moisture": 31,
+      "temperature": 19,
+      "humidity": 57,
+      "waterLevel": 78,
+      "timestamp": "2026-06-22T10:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-16",
+      "moisture": 27,
+      "temperature": 18,
+      "humidity": 59,
+      "waterLevel": 79,
+      "timestamp": "2026-06-22T11:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-15",
+      "moisture": 25,
+      "temperature": 17,
+      "humidity": 61,
+      "waterLevel": 80,
+      "timestamp": "2026-06-22T12:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-14",
+      "moisture": 25,
+      "temperature": 17,
+      "humidity": 63,
+      "waterLevel": 76,
+      "timestamp": "2026-06-22T13:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-13",
+      "moisture": 26,
+      "temperature": 17,
+      "humidity": 65,
+      "waterLevel": 77,
+      "timestamp": "2026-06-22T14:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-12",
+      "moisture": 28,
+      "temperature": 17,
+      "humidity": 66,
+      "waterLevel": 78,
+      "timestamp": "2026-06-22T15:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-11",
+      "moisture": 32,
+      "temperature": 17,
+      "humidity": 68,
+      "waterLevel": 79,
+      "timestamp": "2026-06-22T16:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-10",
+      "moisture": 37,
+      "temperature": 17,
+      "humidity": 69,
+      "waterLevel": 80,
+      "timestamp": "2026-06-22T17:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-9",
+      "moisture": 42,
+      "temperature": 18,
+      "humidity": 69,
+      "waterLevel": 76,
+      "timestamp": "2026-06-22T18:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-8",
+      "moisture": 46,
+      "temperature": 19,
+      "humidity": 69,
+      "waterLevel": 77,
+      "timestamp": "2026-06-22T19:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-7",
+      "moisture": 50,
+      "temperature": 21,
+      "humidity": 69,
+      "waterLevel": 78,
+      "timestamp": "2026-06-22T20:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-6",
+      "moisture": 53,
+      "temperature": 22,
+      "humidity": 69,
+      "waterLevel": 79,
+      "timestamp": "2026-06-22T21:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-5",
+      "moisture": 54,
+      "temperature": 23,
+      "humidity": 68,
+      "waterLevel": 80,
+      "timestamp": "2026-06-22T22:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-4",
+      "moisture": 54,
+      "temperature": 24,
+      "humidity": 67,
+      "waterLevel": 76,
+      "timestamp": "2026-06-22T23:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-3",
+      "moisture": 52,
+      "temperature": 25,
+      "humidity": 65,
+      "waterLevel": 77,
+      "timestamp": "2026-06-23T00:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-2",
+      "moisture": 49,
+      "temperature": 26,
+      "humidity": 63,
+      "waterLevel": 78,
+      "timestamp": "2026-06-23T01:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-1",
+      "moisture": 44,
+      "temperature": 26,
+      "humidity": 61,
+      "waterLevel": 79,
+      "timestamp": "2026-06-23T02:44:05.697Z"
+    },
+    {
+      "id": "sensor-init-0",
+      "moisture": 40,
+      "temperature": 27,
+      "humidity": 60,
+      "waterLevel": 80,
+      "timestamp": "2026-06-23T03:44:05.697Z"
+    }
+  ],
+  "irrigation": [
+    {
+      "id": "irr-1",
+      "pumpStatus": "OFF",
+      "waterUsage": 250,
+      "timestamp": "2026-06-22T03:44:05.697Z"
+    },
+    {
+      "id": "irr-2",
+      "pumpStatus": "OFF",
+      "waterUsage": 320,
+      "timestamp": "2026-06-22T15:44:05.697Z"
+    }
+  ]
+}
